@@ -1,0 +1,35 @@
+@import "tailwindcss";
+@import "./styles/theme.css";
+
+/* Global base styles */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+html, body, #root {
+  height: 100%;
+  background: var(--color-bg);
+  color: var(--color-primary);
+}
+
+/* Improve text rendering (professional dashboards do this) */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* danger pulse used for critical pollution */
+@keyframes dangerPulse {
+  0%   { transform: scale(1); opacity: 0.9; }
+  70%  { transform: scale(1.8); opacity: 0; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+.aqi-pulse {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 9999px;
+  background: rgba(230,57,70,0.35);
+  animation: dangerPulse 2s infinite;
+}

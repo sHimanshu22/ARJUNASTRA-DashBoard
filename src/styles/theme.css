@@ -1,0 +1,27 @@
+@theme {
+  /* ===== SURFACES ===== */
+  --color-primary: #0B1F2A;
+  --color-secondary: #123D52;
+  --color-accent: #2A9D8F;
+
+  /* ===== STATUS COLORS ===== */
+  --color-danger: #E63946;
+  --color-warning: #F4A261;
+  --color-safe: #2DC653;
+
+  /* ===== BACKGROUNDS ===== */
+  --color-bg: #F5F7FA;
+  --color-card: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-muted: #6B7280;
+
+  /* ===== TYPOGRAPHY ===== */
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* ===== SHADOWS ===== */
+  --shadow-soft: 0 2px 8px rgba(0,0,0,0.06);
+  --shadow-elevated: 0 6px 20px rgba(0,0,0,0.08);
+
+  /* ===== RADIUS ===== */
+  --radius-card: 12px;
+}
